@@ -57,22 +57,34 @@ Hold and Release
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
+* Plan out Centric Circles
+* Input assets
+* Have the inner circle scale out
+* Have the outer circle detect when the inner circle is released in its area
+* reset the game
+* add score system
+* add color to game
+* add StartScene and have it transition to GameScene
+* add GameOver and have it display high score and options to return to the StartScene or replay the game
 
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Have a randomized set color scheme 
+* add aesthetic sounds 
+* add clear transition
+* add smooth animation
+* have the high score save the even if user kills app 
 
 #### Week 3
-* [goals for the week]
+* VACATION (Work as much as you can with polish)
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* VACATION (Work as much as you can with polish
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+* Put any last minute touches 
+* Launch App in store
 
 
 [Back to top ^](#)
